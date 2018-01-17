@@ -27,3 +27,7 @@
 8.	Acessando o endereço do seu Home Assistant, você verá esta tela, aproveite para dar uma olhada na página de [componentes do Home Assistant](https://home-assistant.io/components/#featured) e se interar com as milhares de possibilidades de automações para sua residência. Aguarde o término da instalação.
 
 ![Tela de instalação do Hass.io](https://home-assistant.io/images/hassio/screenshots/first-start.png)
+
+Sua instalação estará pronta quando você ver esta página:
+
+![Instalação finalizada](http://jolahde.kapsi.fi/wp-content/uploads/2017/08/Screenshot-from-2017-08-13-16-21-24-1024x535.png)
