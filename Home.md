@@ -1,3 +1,5 @@
+![Titulo](https://inventability.net/assets/pics/posts/tips/feature/hass.png)
+
 Bem-vindo ao HomeAssistant wiki!
 
 # Automação com Home Assistant Hass.io
