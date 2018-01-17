@@ -25,4 +25,5 @@
 6.	Sua Raspberry Pi irá dar o boot, se conectar à internet e baixar a última versão  do Home Assistant, isto demora em média 20 minutos, vá tomar um café e olhar seu Whatsapp.
 7.	O Home Assistant estará disponível através do endereço http://hassio.local:8123.
 8.	Acessando o endereço do seu Home Assistant, você verá esta tela, aproveite para dar uma olhada na página de [componentes do Home Assistant](https://home-assistant.io/components/#featured) e se interar com as milhares de possibilidades de automações para sua residência. Aguarde o término da instalação.
+
 ![Tela de instalação do Hass.io](https://home-assistant.io/images/hassio/screenshots/first-start.png)
